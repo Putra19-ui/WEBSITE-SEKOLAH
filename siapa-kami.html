@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siapa Kami - Profil Pembuat</title>
+    <link rel="stylesheet" href="siapakami-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="profile-container">
+        <div class="profile-card">
+            <div class="profile-content">
+                <div class="profile-image">
+                    <i class="fas fa-user-circle"></i> 
+                </div>
+                <div class="profile-text">
+                    <h2>Putra</h2>
+                    <p class="tagline">Full-Stack Developer & Designer</p>
+                    <hr>
+                    <p class="description">
+                        Halo! Saya <strong>Putra</strong>, sosok di balik layar yang membangun website ini. 
+                        Saya memiliki gairah yang besar dalam dunia pengembangan web dan desain antarmuka pengguna.
+                    </p>
+                    <p class="description">
+                        Website ini dirancang untuk memberikan informasi yang akurat dan mudah diakses bagi seluruh siswa maupun calon siswa. 
+                        Fokus utama saya adalah menciptakan pengalaman digital yang responsif, modern, dan fungsional.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Efek muncul (fade-in) saat halaman dimuat
+        window.addEventListener('load', () => {
+            document.querySelector('.profile-card').style.opacity = '1';
+            document.querySelector('.profile-card').style.transform = 'translateY(0)';
+        });
+    </script>
+</body>
+</html>
